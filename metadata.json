@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Kinrys Decors and Creations",
+  "description": "Leading supplier of gypsum ceiling materials and drywall systems in Kenya. High-quality gypsum boards, metal studs, channels, and ceiling tiles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

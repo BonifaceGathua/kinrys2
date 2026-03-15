@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-brown: #5D4037;
+  --color-brand-red: #D32F2F;
+  --color-brand-purple: #7B1FA2;
+  --color-brand-blue: #1976D2;
+  --color-brand-black: #212121;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-brand-black font-sans;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.section-padding {
+  @apply py-20 px-6 md:px-12 lg:px-24;
+}
+
+.heading-lg {
+  @apply text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight;
+}
+
+.heading-md {
+  @apply text-3xl md:text-4xl font-bold tracking-tight;
+}
+
+.text-muted {
+  @apply text-gray-600 leading-relaxed;
+}
